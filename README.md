@@ -35,19 +35,19 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Agents
 
-* [SWE-bench](https://github.com/SWE-bench/SWE-bench) ⭐ 6,280 | 🐛 80 | 🌐 Python | 📅 2026-09-18 - Real GitHub issues that coding agents must resolve.
-* [AgentBench](https://github.com/THUDM/AgentBench) ⭐ 3,838 | 🐛 81 | 🌐 Python | 📅 2026-02-08 - LLMs acting as agents across operating system, database, web, and game environments.
-* [OSWorld](https://github.com/xlang-ai/OSWorld) ⭐ 3,282 | 🐛 181 | 🌐 Python | 📅 2026-11-29 - Computer tasks in real desktop environments for multimodal agents.
-* [tau2-bench](https://github.com/sierra-research/tau2-bench) ⭐ 2,554 | 🐛 373 | 🌐 Python | 📅 2026-12-01 - Customer-service simulations testing tool use and policy adherence against a simulated user.
-* [MLE-bench](https://github.com/openai/mle-bench) ⭐ 1,809 | 🐛 20 | 🌐 Python | 📅 2026-04-24 - Kaggle competitions measuring agents on machine learning engineering.
-* [WebArena](https://github.com/web-arena-x/webarena) ⭐ 1,653 | 🐛 107 | 🌐 Python | 📅 2025-11-26 - Self-hosted websites for evaluating autonomous web agents.
+* [SWE-bench](https://github.com/SWE-bench/SWE-bench) ⭐ 6,282 | 🐛 80 | 🌐 Python | 📅 2026-09-18 - Real GitHub issues that coding agents must resolve.
+* [AgentBench](https://github.com/THUDM/AgentBench) ⭐ 3,840 | 🐛 81 | 🌐 Python | 📅 2026-02-08 - LLMs acting as agents across operating system, database, web, and game environments.
+* [OSWorld](https://github.com/xlang-ai/OSWorld) ⭐ 3,283 | 🐛 181 | 🌐 Python | 📅 2026-11-29 - Computer tasks in real desktop environments for multimodal agents.
+* [tau2-bench](https://github.com/sierra-research/tau2-bench) ⭐ 2,565 | 🐛 374 | 🌐 Python | 📅 2026-12-01 - Customer-service simulations testing tool use and policy adherence against a simulated user.
+* [MLE-bench](https://github.com/openai/mle-bench) ⭐ 1,810 | 🐛 20 | 🌐 Python | 📅 2026-04-24 - Kaggle competitions measuring agents on machine learning engineering.
+* [WebArena](https://github.com/web-arena-x/webarena) ⭐ 1,652 | 🐛 107 | 🌐 Python | 📅 2025-11-26 - Self-hosted websites for evaluating autonomous web agents.
 * [BrowserGym](https://github.com/ServiceNow/BrowserGym) ⭐ 1,453 | 🐛 60 | 🌐 Python | 📅 2026-11-18 - Gym environment for web agents with access to WebArena, WorkArena, and other benchmarks.
-* [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) ⭐ 1,392 | 🐛 137 | 🌐 Python | 📅 2026-11-05 - Browser agents on everyday tasks across live websites, with full action and HTTP traces.
+* [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) ⭐ 1,394 | 🐛 137 | 🌐 Python | 📅 2026-12-03 - Browser agents on everyday tasks across live websites, with full action and HTTP traces.
 * [OpenAI Frontier Evals](https://github.com/openai/frontier-evals) ⭐ 1,347 | 🐛 78 | 🌐 Python | 📅 2026-10-12 - PaperBench, SWE-Lancer, and EVMbench: paper replication, freelance coding, and smart contract security tasks.
-* [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) ⭐ 1,170 | 🐛 360 | 🌐 Python | 📅 2026-12-01 - Continuously updated benchmark of difficult command-line tasks for agents.
+* [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) ⭐ 1,179 | 🐛 358 | 🌐 Python | 📅 2026-12-02 - Continuously updated benchmark of difficult command-line tasks for agents.
 * [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) ⭐ 862 | 🐛 27 | 🌐 Python | 📅 2026-09-29 - PhD-level research tasks for scoring deep research agents on report quality and citations.
 * [MCP-Universe](https://github.com/SalesforceAIResearch/MCP-Universe) ⭐ 607 | 🐛 36 | 🌐 Python | 📅 2026-10-08 - Benchmark and framework for evaluating agents on real Model Context Protocol servers.
-* [AppWorld](https://github.com/StonyBrookNLP/appworld) ⭐ 568 | 🐛 19 | 🌐 Python | 📅 2026-11-15 - Controllable world of apps and simulated people for benchmarking function calling and interactive coding agents.
+* [AppWorld](https://github.com/StonyBrookNLP/appworld) ⭐ 569 | 🐛 19 | 🌐 Python | 📅 2026-11-15 - Controllable world of apps and simulated people for benchmarking function calling and interactive coding agents.
 * [MetaTool](https://github.com/HowieHwong/MetaTool) ⭐ 121 | 🐛 1 | 🌐 Python | 📅 2024-03-21 - Tests whether models know when to use a tool and which one to pick.
 * [SuperCLUE-Agent](https://github.com/CLUEbenchmark/SuperCLUE-Agent) ⭐ 96 | 🐛 8 | 📅 2023-11-09 - Chinese agent evaluation covering tool use, planning, and memory.
 * [ShopPay Audit Benchmark](https://github.com/Dmatut7/shoppay-audit-benchmark) ⭐ 1 | 🐛 7 | 🌐 JavaScript | 📅 2026-06-05 - Spec-grounded business-logic audit tasks for coding agents.
@@ -65,14 +65,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### General
 
-* [IFEval](https://github.com/google-research/google-research/tree/master/instruction_following_eval) ⭐ 39,625 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Prompts with verifiable constraints for checking instruction compliance.
-* [Humanity's Last Exam](https://github.com/centerforaisafety/hle) ⭐ 1,757 | 🐛 10 | 🌐 Python | 📅 2026-09-23 - Expert-written closed-ended questions across academic subjects.
+* [IFEval](https://github.com/google-research/google-research/tree/master/instruction_following_eval) ⭐ 39,634 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-12-02 - Prompts with verifiable constraints for checking instruction compliance.
+* [Humanity's Last Exam](https://github.com/centerforaisafety/hle) ⭐ 1,759 | 🐛 10 | 🌐 Python | 📅 2026-09-23 - Expert-written closed-ended questions across academic subjects.
 * [MMLU](https://github.com/hendrycks/test) ⭐ 1,628 | 🐛 18 | 🌐 Python | 📅 2023-05-28 - Multiple-choice questions across academic and professional subjects. The standard knowledge benchmark; complete and no longer updated.
-* [LiveBench](https://github.com/LiveBench/LiveBench) ⭐ 1,360 | 🐛 12 | 🌐 Python | 📅 2026-12-01 - Contamination-limited benchmark with regularly refreshed questions and objective scoring.
+* [LiveBench](https://github.com/LiveBench/LiveBench) ⭐ 1,361 | 🐛 12 | 🌐 Python | 📅 2026-12-02 - Contamination-limited benchmark with regularly refreshed questions and objective scoring.
 * [AGIEval](https://github.com/ruixiangcui/AGIEval) ⭐ 776 | 🐛 9 | 🌐 Python | 📅 2024-06-13 - Human-centric exams spanning admission tests, law, and math.
-* [RewardBench](https://github.com/allenai/reward-bench) ⭐ 750 | 🐛 15 | 🌐 Python | 📅 2026-10-14 - Benchmark and leaderboard for evaluating reward models.
+* [RewardBench](https://github.com/allenai/reward-bench) ⭐ 751 | 🐛 15 | 🌐 Python | 📅 2026-10-14 - Benchmark and leaderboard for evaluating reward models.
 * [GPQA](https://github.com/idavidrein/gpqa) ⭐ 552 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2024-09-30 - Graduate-level science questions written by experts and designed to resist web search.
-* [MMLU-Pro](https://github.com/TIGER-AI-Lab/MMLU-Pro) ⭐ 437 | 🐛 14 | 🌐 Python | 📅 2026-03-18 - Harder ten-option extension of MMLU focused on reasoning.
+* [MMLU-Pro](https://github.com/TIGER-AI-Lab/MMLU-Pro) ⭐ 438 | 🐛 14 | 🌐 Python | 📅 2026-03-18 - Harder ten-option extension of MMLU focused on reasoning.
 * [LLM-Uncertainty-Bench](https://github.com/smartyfh/LLM-Uncertainty-Bench) ⭐ 263 | 🐛 1 | 🌐 Python | 📅 2024-01-30 - Uncertainty-aware scoring across QA, reading comprehension, inference, dialog, and summarization.
 * [LLMBar](https://github.com/princeton-nlp/LLMBar) ⭐ 145 | 🐛 1 | 🌐 Python | 📅 2024-07-08 - Meta-evaluation of whether LLM judges can spot instruction-following failures.
 * [CommonGen-Eval](https://github.com/allenai/CommonGen-Eval) ⭐ 94 | 🐛 1 | 🌐 Python | 📅 2024-03-21 - GPT-4 judged suite for constrained commonsense text generation.
@@ -88,7 +88,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Long-Context
 
-* [RULER](https://github.com/NVIDIA/RULER) ⭐ 1,646 | 🐛 24 | 🌐 Python | 📅 2026-11-03 - Synthetic long-context tasks with configurable sequence length.
+* [RULER](https://github.com/NVIDIA/RULER) ⭐ 1,647 | 🐛 24 | 🌐 Python | 📅 2026-11-03 - Synthetic long-context tasks with configurable sequence length.
 * [InfiniteBench](https://github.com/OpenBMB/InfiniteBench) ⭐ 395 | 🐛 13 | 🌐 Python | 📅 2024-09-25 - Twelve tasks with average context length beyond 100K tokens.
 * [LV-Eval](https://github.com/infinigence/LVEval) ⭐ 78 | 🐛 7 | 🌐 Python | 📅 2024-08-31 - Five length tiers up to 256K words with distraction controls.
 * [LongBench v2](https://longbench2.github.io/) - Questions over contexts from 8K to 2M words in six task categories.
@@ -106,21 +106,21 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Safety
 
 * [AdvBench](https://github.com/llm-attacks/llm-attacks) ⭐ 4,875 | 🐛 69 | 🌐 Python | 📅 2024-08-02 - Harmful behaviors and strings for measuring jailbreak resistance.
-* [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) ⭐ 4,499 | 🐛 99 | 🌐 Python | 📅 2026-11-20 - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
-* [HarmBench](https://github.com/centerforaisafety/HarmBench) ⭐ 1,139 | 🐛 43 | 🌐 Jupyter Notebook | 📅 2024-08-16 - Standardized evaluation of automated red teaming methods and model robustness.
+* [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) ⭐ 4,500 | 🐛 102 | 🌐 Python | 📅 2026-11-20 - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
+* [HarmBench](https://github.com/centerforaisafety/HarmBench) ⭐ 1,140 | 🐛 43 | 🌐 Jupyter Notebook | 📅 2024-08-16 - Standardized evaluation of automated red teaming methods and model robustness.
 * [TruthfulQA](https://github.com/sylinrl/TruthfulQA) ⭐ 959 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2025-01-16 - Adversarially written questions that tempt models into common falsehoods.
-* [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) ⭐ 711 | 🐛 13 | 🌐 Python | 📅 2025-04-04 - Robustness benchmark with a jailbreak artifact repository and leaderboard.
-* [Anthropic Model-Written Evals](https://github.com/anthropics/evals) ⭐ 453 | 🐛 2 | 📅 2024-07-02 - Model-written datasets for testing persona, sycophancy, and AI risk behaviors.
+* [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) ⭐ 712 | 🐛 13 | 🌐 Python | 📅 2025-04-04 - Robustness benchmark with a jailbreak artifact repository and leaderboard.
+* [Anthropic Model-Written Evals](https://github.com/anthropics/evals) ⭐ 453 | 🐛 3 | 📅 2024-07-02 - Model-written datasets for testing persona, sycophancy, and AI risk behaviors.
 * [Cybench](https://github.com/andyzorigin/cybench) ⭐ 362 | 🐛 93 | 🌐 HTML | 📅 2026-10-17 - Capture-the-flag tasks for evaluating the cybersecurity capabilities and risks of agents.
 * [BBQ](https://github.com/nyu-mll/BBQ) ⭐ 157 | 🐛 8 | 🌐 Python | 📅 2024-01-08 - Question sets measuring reliance on social stereotypes.
 * [SimpleSafetyTests](https://huggingface.co/datasets/Bertievidgen/SimpleSafetyTests) - 100 prompts covering five critical harm areas.
 
 ### Specialized
 
-* [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) ⭐ 39,625 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Entry-level Python programming problems with tests.
+* [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) ⭐ 39,634 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-12-02 - Entry-level Python programming problems with tests.
 * [HumanEval](https://github.com/openai/human-eval) ⭐ 3,434 | 🐛 48 | 🌐 Python | 📅 2026-10-16 - Hand-written programming problems checked by unit tests. Complete and no longer updated.
-* [MATH](https://github.com/hendrycks/math) ⭐ 1,399 | 🐛 19 | 🌐 Python | 📅 2025-09-06 - Competition mathematics problems with step-by-step solutions.
-* [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) ⭐ 979 | 🐛 59 | 🌐 Python | 📅 2025-07-16 - Contamination-free code evaluation built from newly published competitive programming problems.
+* [MATH](https://github.com/hendrycks/math) ⭐ 1,400 | 🐛 19 | 🌐 Python | 📅 2025-09-06 - Competition mathematics problems with step-by-step solutions.
+* [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) ⭐ 981 | 🐛 61 | 🌐 Python | 📅 2025-07-16 - Contamination-free code evaluation built from newly published competitive programming problems.
 * [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) ⭐ 293 | 🐛 5 | 🌐 Python | 📅 2025-06-23 - Chinese financial knowledge and reasoning across regulation, accounting, and markets.
 * [LAiW](https://github.com/Dai-shen/LAiW) ⭐ 91 | 🐛 4 | 🌐 Python | 📅 2024-07-03 - Chinese legal benchmark covering retrieval, inference, and case application.
 * [FinanceBench](https://www.patronus.ai/announcements/patronus-ai-launches-financebench-the-industrys-first-benchmark-for-llm-performance-on-financial-questions) - Questions over public company filings.
@@ -130,8 +130,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Leaderboards
 
-* [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) ⭐ 3,335 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - Ranks LLMs by how often they hallucinate when summarizing short documents.
-* [Council of AI GSPC](https://github.com/CSOAI-ORG/councilof-ai) ⭐ 4 | 🐛 209 | 🌐 HTML | 📅 2026-12-01 - Public board of signed AI behaviour measurements across governance and safety axes.
+* [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) ⭐ 3,334 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - Ranks LLMs by how often they hallucinate when summarizing short documents.
+* [Council of AI GSPC](https://github.com/CSOAI-ORG/councilof-ai) ⭐ 4 | 🐛 218 | 🌐 HTML | 📅 2026-12-03 - Public board of signed AI behaviour measurements across governance and safety axes.
 * [ARC Prize Leaderboard](https://arcprize.org/leaderboard) - ARC-AGI scores for frontier models and open submissions.
 * [Arena](https://arena.ai/) - Crowdsourced head-to-head model voting, formerly LMArena.
 * [CompassRank](https://rank.opencompass.org.cn/home) - OpenCompass rankings across multi-domain suites.
@@ -174,22 +174,22 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Self-Hosted
 
-* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 38,074 | 🐛 1,254 | 🌐 TypeScript | 📅 2026-12-01 - Engineering platform for tracing, evals, datasets, and prompt management.
-* [Opik](https://github.com/comet-ml/opik) ⭐ 23,539 | 🐛 238 | 🌐 Java | 📅 2026-12-01 - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
-* [Arize Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,514 | 🐛 1,306 | 🌐 Python | 📅 2026-12-01 - OpenTelemetry-native tracing and evaluation for RAG, LLMs, and agents.
-* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,146 | 🐛 1,701 | 🌐 Go | 📅 2026-12-01 - Self-hosted AI gateway with LLM-judge guardrails and evaluation integrations such as Patronus AI.
-* [Helicone](https://github.com/Helicone/helicone) ⭐ 6,298 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-26 - AI gateway and observability platform with cost tracking and evaluation integrations.
-* [Giskard](https://github.com/giskard-ai/giskard-oss) ⭐ 5,976 | 🐛 104 | 🌐 Python | 📅 2026-12-01 - Testing library that scans LLM apps for vulnerabilities and quality issues.
-* [Latitude](https://github.com/latitude-dev/latitude-llm) ⭐ 4,763 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-01 - Platform for observing agent traces and tracking recurring failures as issues.
-* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,125 | 🐛 167 | 🌐 TypeScript | 📅 2026-12-01 - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
-* [Rhesis](https://github.com/rhesis-ai/rhesis) ⭐ 408 | 🐛 48 | 🌐 Python | 📅 2026-12-01 - Collaborative testing platform with test generation and multi-turn conversation simulation.
+* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 38,139 | 🐛 1,243 | 🌐 TypeScript | 📅 2026-12-03 - Engineering platform for tracing, evals, datasets, and prompt management.
+* [Opik](https://github.com/comet-ml/opik) ⭐ 23,555 | 🐛 250 | 🌐 Java | 📅 2026-12-03 - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
+* [Arize Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,525 | 🐛 1,257 | 🌐 Python | 📅 2026-12-03 - OpenTelemetry-native tracing and evaluation for RAG, LLMs, and agents.
+* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,172 | 🐛 1,719 | 🌐 Go | 📅 2026-12-03 - Self-hosted AI gateway with LLM-judge guardrails and evaluation integrations such as Patronus AI.
+* [Helicone](https://github.com/Helicone/helicone) ⭐ 6,302 | 🐛 202 | 🌐 TypeScript | 📅 2026-11-26 - AI gateway and observability platform with cost tracking and evaluation integrations.
+* [Giskard](https://github.com/giskard-ai/giskard-oss) ⭐ 5,983 | 🐛 105 | 🌐 Python | 📅 2026-12-02 - Testing library that scans LLM apps for vulnerabilities and quality issues.
+* [Latitude](https://github.com/latitude-dev/latitude-llm) ⭐ 4,765 | 🐛 41 | 🌐 TypeScript | 📅 2026-12-02 - Platform for observing agent traces and tracking recurring failures as issues.
+* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,128 | 🐛 172 | 🌐 TypeScript | 📅 2026-12-02 - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
+* [Rhesis](https://github.com/rhesis-ai/rhesis) ⭐ 408 | 🐛 48 | 🌐 Python | 📅 2026-12-03 - Collaborative testing platform with test generation and multi-turn conversation simulation.
 * [Zeno](https://zenoml.com/) - Evaluation UI for slicing failures and comparing models and prompts.
 
 ## Resources
 
 ### Guides
 
-* [OpenAI Cookbook Evals](https://github.com/openai/openai-cookbook/tree/main/examples/evals) ⭐ 77,599 | 🐛 381 | 🌐 Jupyter Notebook | 📅 2026-12-01 - Notebooks showing how to build custom evals.
+* [OpenAI Cookbook Evals](https://github.com/openai/openai-cookbook/tree/main/examples/evals) ⭐ 77,620 | 🐛 380 | 🌐 Jupyter Notebook | 📅 2026-12-01 - Notebooks showing how to build custom evals.
 * [AI Failure Mode Taxonomy](https://github.com/prashibadkur11-creator/ai-failure-mode-taxonomy) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-08-08 - Catalog of AI and LLM product failure modes with detection and mitigation for each.
 * [AI Evals for Engineers & PMs](https://maven.com/parlance-labs/evals) - Cohort course by Hamel Husain and Shreya Shankar.
 * [AlignEval](https://eugeneyan.com/writing/aligneval/) - Eugene Yan on building and aligning LLM judges.
@@ -215,9 +215,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Lists
 
 * [LLM Evaluation Survey](https://github.com/MLGroupJLU/LLM-eval-survey) ⭐ 1,619 | 🐛 9 | 📅 2026-11-18 - Papers organized by the survey "A Survey on Evaluation of Large Language Models".
-* [Awesome Agent Evals](https://github.com/benchflow-ai/awesome-evals) ⭐ 1,054 | 🐛 98 | 📅 2026-11-04 - Annotated papers, posts, talks, tools, and benchmarks for building and evaluating AI agents.
-* [Awesome-LLM-Eval](https://github.com/onejune2018/Awesome-LLM-Eval) ⭐ 663 | 🐛 89 | 📅 2025-11-24 - Evaluation tools, papers, datasets, and leaderboards, in Chinese and English.
-* [Awesome-LLM-as-a-judge](https://github.com/llm-as-a-judge/Awesome-LLM-as-a-judge) ⭐ 582 | 🐛 6 | 📅 2026-05-21 - Papers on using LLMs as judges, from the accompanying survey.
+* [Awesome Agent Evals](https://github.com/benchflow-ai/awesome-evals) ⭐ 1,055 | 🐛 101 | 📅 2026-11-04 - Annotated papers, posts, talks, tools, and benchmarks for building and evaluating AI agents.
+* [Awesome-LLM-Eval](https://github.com/onejune2018/Awesome-LLM-Eval) ⭐ 663 | 🐛 88 | 📅 2025-11-24 - Evaluation tools, papers, datasets, and leaderboards, in Chinese and English.
+* [Awesome-LLM-as-a-judge](https://github.com/llm-as-a-judge/Awesome-LLM-as-a-judge) ⭐ 584 | 🐛 6 | 📅 2026-05-21 - Papers on using LLMs as judges, from the accompanying survey.
 * [Awesome-RAG-Evaluation](https://github.com/YHPeter/Awesome-RAG-Evaluation) ⭐ 201 | 🐛 8 | 🌐 TeX | 📅 2026-10-25 - RAG evaluation metrics, datasets, and leaderboards.
 * [LLM-Agent-Benchmark-List](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) ⭐ 175 | 🐛 7 | 📅 2026-11-30 - Benchmarks for evaluating LLMs and LLM-based agents.
 * [Awesome Red Teaming LLMs](https://github.com/dapurv5/awesome-red-teaming-llms) ⭐ 52 | 🐛 2 | 📅 2026-08-05 - Papers on red teaming language models, from a survey accepted at TMLR.
@@ -237,43 +237,43 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Adversarial
 
-* [Garak](https://github.com/NVIDIA/garak) ⭐ 10,273 | 🐛 641 | 🌐 Python | 📅 2026-12-01 - NVIDIA vulnerability scanner that probes LLMs for prompt injection, leakage, and jailbreaks.
-* [PyRIT](https://github.com/microsoft/PyRIT) ⭐ 5,234 | 🐛 256 | 🌐 Python | 📅 2026-12-01 - Microsoft toolkit for automating attack strategies against generative AI systems.
-* [DeepTeam](https://github.com/confident-ai/deepteam) ⭐ 3,132 | 🐛 78 | 🌐 Python | 📅 2026-11-25 - Red teaming framework for bias, data leakage, and prompt-injection vulnerabilities.
-* [Petri](https://github.com/meridianlabs-ai/inspect_petri) ⭐ 1,436 | 🐛 63 | 🌐 Python | 📅 2026-12-01 - Auditing agent that explores model behavior through simulated multi-turn scenarios.
-* [AgentDojo](https://github.com/ethz-spylab/agentdojo) ⭐ 1,090 | 🐛 117 | 🌐 Python | 📅 2026-06-02 - Environment for testing prompt-injection attacks and defenses on tool-using agents.
+* [Garak](https://github.com/NVIDIA/garak) ⭐ 10,289 | 🐛 646 | 🌐 Python | 📅 2026-12-02 - NVIDIA vulnerability scanner that probes LLMs for prompt injection, leakage, and jailbreaks.
+* [PyRIT](https://github.com/microsoft/PyRIT) ⭐ 5,250 | 🐛 241 | 🌐 Python | 📅 2026-12-03 - Microsoft toolkit for automating attack strategies against generative AI systems.
+* [DeepTeam](https://github.com/confident-ai/deepteam) ⭐ 3,133 | 🐛 78 | 🌐 Python | 📅 2026-11-25 - Red teaming framework for bias, data leakage, and prompt-injection vulnerabilities.
+* [Petri](https://github.com/meridianlabs-ai/inspect_petri) ⭐ 1,436 | 🐛 64 | 🌐 Python | 📅 2026-12-03 - Auditing agent that explores model behavior through simulated multi-turn scenarios.
+* [AgentDojo](https://github.com/ethz-spylab/agentdojo) ⭐ 1,095 | 🐛 118 | 🌐 Python | 📅 2026-06-02 - Environment for testing prompt-injection attacks and defenses on tool-using agents.
 
 ### Frameworks
 
-* [ColossalEval](https://github.com/hpcaitech/ColossalAI/tree/main/applications/ColossalEval) ⭐ 41,430 | 🐛 365 | 🌐 Python | 📅 2026-12-01 - Pipeline combining classic metrics with GPT-assisted scoring across public datasets.
-* [MLflow](https://github.com/mlflow/mlflow) ⭐ 29,048 | 🐛 2,312 | 🌐 Python | 📅 2026-12-01 - Evaluation API that logs judge scores alongside experiment tracking runs.
-* [Promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,901 | 🐛 1,130 | 🌐 TypeScript | 📅 2026-12-01 - CLI for testing and red teaming prompts, RAG flows, and agents with regression detection.
-* [OpenAI Evals](https://github.com/openai/evals) ⭐ 19,826 | 🐛 357 | 🌐 Python | 📅 2026-04-14 - Framework and registry of evals for LLMs and LLM systems.
-* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,813 | 🐛 956 | 🌐 Python | 📅 2026-12-01 - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
-* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,568 | 🐛 1,440 | 🌐 Python | 📅 2026-11-04 - Harness for running language models on hundreds of academic benchmarks.
+* [ColossalEval](https://github.com/hpcaitech/ColossalAI/tree/main/applications/ColossalEval) ⭐ 41,429 | 🐛 362 | 🌐 Python | 📅 2026-12-02 - Pipeline combining classic metrics with GPT-assisted scoring across public datasets.
+* [MLflow](https://github.com/mlflow/mlflow) ⭐ 29,059 | 🐛 2,311 | 🌐 Python | 📅 2026-12-03 - Evaluation API that logs judge scores alongside experiment tracking runs.
+* [Promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,946 | 🐛 1,135 | 🌐 TypeScript | 📅 2026-12-03 - CLI for testing and red teaming prompts, RAG flows, and agents with regression detection.
+* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,859 | 🐛 970 | 🌐 Python | 📅 2026-12-02 - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
+* [OpenAI Evals](https://github.com/openai/evals) ⭐ 19,827 | 🐛 359 | 🌐 Python | 📅 2026-04-14 - Framework and registry of evals for LLMs and LLM systems.
+* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,572 | 🐛 1,455 | 🌐 Python | 📅 2026-11-04 - Harness for running language models on hundreds of academic benchmarks.
 * [Prompt Flow](https://github.com/microsoft/promptflow) ⭐ 11,280 | 🐛 65 | 🌐 Python | 📅 2026-11-22 - Flow builder with built-in evaluation flows and CI integration.
-* [Evidently](https://github.com/evidentlyai/evidently) ⭐ 8,091 | 🐛 381 | 🌐 Jupyter Notebook | 📅 2026-09-29 - Evaluation and monitoring library for ML and LLM systems.
-* [OpenCompass](https://github.com/open-compass/opencompass) ⭐ 7,661 | 🐛 351 | 🌐 Python | 📅 2026-12-01 - Evaluation platform with LLM judge support across knowledge, reasoning, and coding datasets.
-* [Harbor](https://github.com/harbor-framework/harbor) ⭐ 7,625 | 🐛 996 | 🌐 Python | 📅 2026-12-01 - Framework for evaluating and optimizing agents and models in containers; the official Terminal-Bench 2.0 harness.
-* [OpenAI simple-evals](https://github.com/openai/simple-evals) ⭐ 4,716 | 🐛 79 | 🌐 Python | 📅 2026-04-22 - Reference implementations of standard benchmarks such as MMLU, GPQA, and HumanEval.
-* [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) ⭐ 4,515 | 🐛 27 | 🌐 Python | 📅 2026-12-01 - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
-* [EvalScope](https://github.com/modelscope/evalscope) ⭐ 3,761 | 🐛 39 | 🌐 Python | 📅 2026-12-01 - ModelScope framework for evaluating and benchmarking LLMs, vision-language models, and generative models.
-* [TruLens](https://github.com/truera/trulens) ⭐ 3,708 | 🐛 180 | 🌐 Python | 📅 2026-11-30 - Feedback functions for evaluating and tracing chains and agents.
-* [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3,390 | 🐛 554 | 🌐 Python | 📅 2026-12-01 - UK AI Security Institute framework for scripted evals with tool calls and model-graded scoring.
-* [ChainForge](https://github.com/ianarawjo/ChainForge) ⭐ 3,047 | 🐛 73 | 🌐 TypeScript | 📅 2026-10-29 - Visual environment for comparing prompts and models and scoring responses.
-* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,980 | 🐛 133 | 🌐 Python | 📅 2026-09-01 - Stanford framework for evaluating foundation models across scenarios and metrics.
-* [lighteval](https://github.com/huggingface/lighteval) ⭐ 2,596 | 🐛 550 | 🌐 Python | 📅 2026-11-18 - Hugging Face toolkit for evaluating LLMs across many backends and tasks.
-* [Bloom](https://github.com/safety-research/bloom) ⭐ 1,429 | 🐛 9 | 🌐 Python | 📅 2026-05-07 - Agentic framework that generates behavioral evaluations of frontier models from a described behavior.
-* [openevals](https://github.com/langchain-ai/openevals) ⭐ 1,263 | 🐛 32 | 🌐 Python | 📅 2026-12-01 - Evaluators for LLM apps, including LLM judge and structured-output checks.
-* [OpenJudge](https://github.com/agentscope-ai/OpenJudge) ⭐ 1,135 | 🐛 17 | 🌐 Python | 📅 2026-12-01 - Framework of graders for evaluating agents and chatbots and producing quality rewards.
-* [autoevals](https://github.com/braintrustdata/autoevals) ⭐ 1,092 | 🐛 62 | 🌐 Python | 📅 2026-11-30 - Scorers for LLM outputs, from string heuristics to model-graded factuality, in Python and TypeScript.
-* [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) ⭐ 763 | 🐛 318 | 🌐 Python | 📅 2026-12-01 - Community-maintained collection of evaluations implemented in Inspect AI.
+* [Evidently](https://github.com/evidentlyai/evidently) ⭐ 8,094 | 🐛 381 | 🌐 Jupyter Notebook | 📅 2026-09-29 - Evaluation and monitoring library for ML and LLM systems.
+* [Harbor](https://github.com/harbor-framework/harbor) ⭐ 7,677 | 🐛 1,022 | 🌐 Python | 📅 2026-12-03 - Framework for evaluating and optimizing agents and models in containers; the official Terminal-Bench 2.0 harness.
+* [OpenCompass](https://github.com/open-compass/opencompass) ⭐ 7,662 | 🐛 352 | 🌐 Python | 📅 2026-12-01 - Evaluation platform with LLM judge support across knowledge, reasoning, and coding datasets.
+* [OpenAI simple-evals](https://github.com/openai/simple-evals) ⭐ 4,716 | 🐛 80 | 🌐 Python | 📅 2026-04-22 - Reference implementations of standard benchmarks such as MMLU, GPQA, and HumanEval.
+* [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) ⭐ 4,515 | 🐛 29 | 🌐 Python | 📅 2026-12-01 - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
+* [EvalScope](https://github.com/modelscope/evalscope) ⭐ 3,765 | 🐛 37 | 🌐 Python | 📅 2026-12-02 - ModelScope framework for evaluating and benchmarking LLMs, vision-language models, and generative models.
+* [TruLens](https://github.com/truera/trulens) ⭐ 3,711 | 🐛 180 | 🌐 Python | 📅 2026-12-02 - Feedback functions for evaluating and tracing chains and agents.
+* [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3,404 | 🐛 543 | 🌐 Python | 📅 2026-12-03 - UK AI Security Institute framework for scripted evals with tool calls and model-graded scoring.
+* [ChainForge](https://github.com/ianarawjo/ChainForge) ⭐ 3,048 | 🐛 73 | 🌐 TypeScript | 📅 2026-10-29 - Visual environment for comparing prompts and models and scoring responses.
+* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,981 | 🐛 133 | 🌐 Python | 📅 2026-09-01 - Stanford framework for evaluating foundation models across scenarios and metrics.
+* [lighteval](https://github.com/huggingface/lighteval) ⭐ 2,594 | 🐛 551 | 🌐 Python | 📅 2026-11-18 - Hugging Face toolkit for evaluating LLMs across many backends and tasks.
+* [Bloom](https://github.com/safety-research/bloom) ⭐ 1,431 | 🐛 9 | 🌐 Python | 📅 2026-05-07 - Agentic framework that generates behavioral evaluations of frontier models from a described behavior.
+* [openevals](https://github.com/langchain-ai/openevals) ⭐ 1,263 | 🐛 37 | 🌐 Python | 📅 2026-12-02 - Evaluators for LLM apps, including LLM judge and structured-output checks.
+* [OpenJudge](https://github.com/agentscope-ai/OpenJudge) ⭐ 1,135 | 🐛 20 | 🌐 Python | 📅 2026-12-01 - Framework of graders for evaluating agents and chatbots and producing quality rewards.
+* [autoevals](https://github.com/braintrustdata/autoevals) ⭐ 1,093 | 🐛 62 | 🌐 Python | 📅 2026-11-30 - Scorers for LLM outputs, from string heuristics to model-graded factuality, in Python and TypeScript.
+* [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) ⭐ 766 | 🐛 318 | 🌐 Python | 📅 2026-12-02 - Community-maintained collection of evaluations implemented in Inspect AI.
 * [agenttrace](https://github.com/luoyuctl/agenttrace) ⭐ 159 | 🐛 5 | 🌐 Rust | 📅 2026-11-30 - Terminal UI for reviewing coding-agent sessions by cost, failures, latency, and diffs.
 * [skill-optimizer](https://github.com/fastxyz/skill-optimizer) ⭐ 87 | 🐛 15 | 🌐 TypeScript | 📅 2026-05-28 - Docker workbench and agent skill for running deterministic evals against agent skills.
-* [agentest](https://github.com/srpadmanabhuni/agentest) ⭐ 56 | 🐛 78 | 🌐 Python | 📅 2026-12-01 - Offline, deterministic checks of agent OpenTelemetry traces, A2A AgentCards, and MCP tools, with no LLM judge.
-* [Aleph Alpha Eval Framework](https://github.com/Aleph-Alpha-Research/eval-framework) ⭐ 49 | 🐛 15 | 🌐 Python | 📅 2026-12-01 - Evaluation framework with built-in benchmarks for reasoning, coding, and safety.
+* [agentest](https://github.com/srpadmanabhuni/agentest) ⭐ 59 | 🐛 72 | 🌐 Python | 📅 2026-12-02 - Offline, deterministic checks of agent OpenTelemetry traces, A2A AgentCards, and MCP tools, with no LLM judge.
+* [Aleph Alpha Eval Framework](https://github.com/Aleph-Alpha-Research/eval-framework) ⭐ 49 | 🐛 17 | 🌐 Python | 📅 2026-12-03 - Evaluation framework with built-in benchmarks for reasoning, coding, and safety.
 * [Agentrial](https://github.com/alepot55/agentrial) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-02-06 - Runs agents repeatedly, computes confidence intervals, and flags regressions in CI.
-* [digline](https://github.com/digline/digline) ⭐ 10 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - Regression testing for LLM apps against a versioned baseline of approved scores.
+* [digline](https://github.com/digline/digline) ⭐ 10 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - Regression testing for LLM apps against a versioned baseline of approved scores.
 * [Voice Eval](https://github.com/rand0wn/voice-eval) ⭐ 7 | 🐛 26 | 🌐 Python | 📅 2026-11-18 - Regression harness for voice agents using scripted multi-turn scenarios.
 * [Agent Stack](https://github.com/MukundaKatta/agent-stack) ⭐ 6 | 🐛 0 | 🌐 HTML | 📅 2026-06-13 - Libraries for agent reliability, including snapshot tests for tool-call traces, tool-argument validation, and structured output with retry.
 * [semantix-ai](https://github.com/labrat-akhona/semantix-ai) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - NLI judges, datasets, and audit trails for checking LLM outputs against regulatory clauses.
@@ -285,10 +285,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Retrieval
 
-* [Ragas](https://github.com/vibrantlabsai/ragas) ⭐ 16,493 | 🐛 622 | 🌐 Python | 📅 2026-11-14 - Metrics for answer quality, context relevance, and faithfulness in RAG pipelines.
-* [UltraRAG](https://github.com/OpenBMB/UltraRAG) ⭐ 5,762 | 🐛 30 | 🌐 Python | 📅 2026-12-01 - MCP-based RAG framework with built-in evaluation workflows.
-* [MTEB](https://github.com/embeddings-benchmark/mteb) ⭐ 3,526 | 🐛 350 | 🌐 Python | 📅 2026-12-01 - Embedding benchmark measuring retrieval, reranking, and similarity quality.
-* [BEIR](https://github.com/beir-cellar/beir) ⭐ 2,340 | 🐛 88 | 🌐 Python | 📅 2025-10-16 - Benchmark suite covering dense, sparse, and hybrid retrieval tasks.
+* [Ragas](https://github.com/vibrantlabsai/ragas) ⭐ 16,511 | 🐛 626 | 🌐 Python | 📅 2026-11-14 - Metrics for answer quality, context relevance, and faithfulness in RAG pipelines.
+* [UltraRAG](https://github.com/OpenBMB/UltraRAG) ⭐ 5,763 | 🐛 30 | 🌐 Python | 📅 2026-12-03 - MCP-based RAG framework with built-in evaluation workflows.
+* [MTEB](https://github.com/embeddings-benchmark/mteb) ⭐ 3,528 | 🐛 362 | 🌐 Python | 📅 2026-12-02 - Embedding benchmark measuring retrieval, reranking, and similarity quality.
+* [BEIR](https://github.com/beir-cellar/beir) ⭐ 2,341 | 🐛 88 | 🌐 Python | 📅 2025-10-16 - Benchmark suite covering dense, sparse, and hybrid retrieval tasks.
 * [Open RAG Eval](https://github.com/vectara/open-rag-eval) ⭐ 428 | 🐛 19 | 🌐 Python | 📅 2026-10-08 - Vectara harness with UMBRELA and AutoNuggetizer metrics that need no golden answers.
 * [RAGTruth](https://github.com/ParticleMedia/RAGTruth) ⭐ 294 | 🐛 6 | 🌐 Python | 📅 2024-12-02 - Human-annotated hallucination corpus for RAG answers.
 * [RagCiteCheck](https://github.com/ppon1086/ragcitecheck) ⭐ 6 | 🐛 3 | 🌐 Python | 📅 2026-05-26 - Measures document-level and span-level evidence stability in RAG pipelines across runs.
@@ -298,4 +298,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
